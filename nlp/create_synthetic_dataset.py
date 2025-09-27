@@ -35,8 +35,9 @@ random.seed(42)
 
 df = pd.read_csv(SRC)
 rows = []
+SAMPLES_PER_DISTRICT = 10# synthetic samples per district
 for _, r in df.iterrows():
-    for _ in range(6): # 6 synthetic samples per district
+    for _ in range(SAMPLES_PER_DISTRICT): 
         tpl = random.choice(TEMPLATES)
         txt = tpl.format(district=r["district"], canton=r["canton"], province=r["province"]).strip()
         rows.append({"text": txt, "label": str(r["postal_code"])})

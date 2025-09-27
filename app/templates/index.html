@@ -1,0 +1,43 @@
+/*Minimal Website (FastAPI Templates)
+Create these files for a small, easy web UI that calls the `/predict` endpoint.
+app/templates/index.html`*/
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Buscador de Código Postal (CR)</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<main class="container">
+    <h1>Buscador de Código Postal – Costa Rica</h1>
+    <p class="lead">Escribe dónde vives (distrito/cantón/provincia) y obtén el código postal.</p>
+
+
+    <label for="text">Tu ubicación (texto libre)</label>
+    <textarea id="text" placeholder="Ej.: Vivo en San Pedro de Montes de Oca, San José" rows="3"></textarea>
+
+
+    <div class="row">
+        <label for="topk">Resultados (top‑k)</label>
+        <select id="topk">
+            <option>1</option>
+            <option selected>3</option>
+            <option>5</option>
+        </select>
+        <button id="go">Buscar código postal</button>
+    </div>
+
+
+    <div id="status"></div>
+    <div id="results"></div>
+
+
+    <footer>
+        <small>Modelo: DistilBERT (ES) finetuneado para códigos postales. Si la confianza es baja, se usa un respaldo por palabras clave.</small>
+    </footer>
+</main>
+<script src="/static/script.js"></script>
+</body>
+</html>

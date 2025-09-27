@@ -1,0 +1,18 @@
+## `tests/smoke_test.http`
+
+### Home
+GET http://127.0.0.1:8000/
+
+
+### Health
+GET http://127.0.0.1:8000/health
+
+
+### Predict
+POST http://127.0.0.1:8000/predict
+Content-Type: application/json
+
+
+{
+"text": "Vivo en San Rafael de Escazú, San José"
+}

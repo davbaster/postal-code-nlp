@@ -1,0 +1,9 @@
+.env
+*.xlsx
+postalvenv
+*.pyc
+*.log
+__pycache__
+*.exe
+*.zip
+*.png

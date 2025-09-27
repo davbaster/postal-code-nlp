@@ -1,0 +1,14 @@
+/* app/static/style.css */
+:root { --bg:#0f172a; --card:#111827; --fg:#e5e7eb; --muted:#9ca3af; }
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,Segoe UI,Roboto,Ubuntu,Arial;background:var(--bg);color:var(--fg)}
+.container{max-width:800px;margin:40px auto;padding:24px;background:var(--card);border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+h1{margin:0 0 8px} .lead{color:var(--muted);margin:0 0 20px}
+label{display:block;margin:12px 0 6px;color:var(--muted)}
+textarea{width:100%;padding:12px;border-radius:12px;border:1px solid #293548;background:#0b1220;color:var(--fg)}
+.row{display:flex;gap:12px;align-items:center;margin:16px 0}
+select,button{padding:10px 14px;border-radius:10px;border:1px solid #293548;background:#0b1220;color:var(--fg)}
+button{cursor:pointer;border-color:#475569}
+#status{margin:10px 0;color:var(--muted)}
+#results .card{padding:12px;border:1px solid #293548;border-radius:12px;margin:10px 0;background:#0b1220}
+.code{font-weight:700;font-size:1.2rem}
+.score{color:var(--muted)}
